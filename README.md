@@ -1,3 +1,5 @@
+![icecap-ai-transformation — project banner](assets/banner.svg)
+
 # ⬡ IceCap AI Transformation Engine
 
 <div align="center">
